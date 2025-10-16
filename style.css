@@ -1,0 +1,313 @@
+/* Reset & base styles */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: #f8f9fa;
+    color: #222;
+    position: relative;
+    min-height: 100vh;
+    padding-top: 4.5rem; /* navbar offset */
+    line-height: 1.6;
+    animation: fadeIn 1s ease-in-out; /* Animation on load */
+}
+
+header,
+footer {
+    width: 100%;
+}
+
+/* Footer Styling */
+footer {
+    background: rgba(0, 0, 55, 0.85);
+    color: #fff;
+    text-align: center;
+    padding: 1.5rem 0;
+    font-size: 1rem;
+    position: relative;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    animation: fadeInFooter 1.5s ease-in-out;
+    box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+}
+
+footer a {
+    color: #ffcc00;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+footer a:hover {
+    color: #fff;
+    transform: scale(1.1);
+}
+
+footer p {
+    font-size: 0.9rem;
+    opacity: 0.8;
+    animation: footerBlink 5s ease-in-out infinite;
+}
+
+.NavigationBar {
+    height: 4rem;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    background: rgba(0,0,55,0.85);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    padding: 0 1.5rem;
+    font-size: 1rem;
+    color: #fff;
+    animation: navBarAn 1s linear;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+.NavigationBar img {
+    margin: 0 0.5rem;
+    height: 2.5rem;
+    transition: height 0.35s, box-shadow 0.3s;
+    border-radius: 6px;
+    object-fit: contain;
+}
+
+.NavigationBar img:hover {
+    height: 3.2rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.13);
+    transform: scale(1.1); /* Grow effect */
+}
+
+.NavigationBar .BookTitle {
+    margin: 0 1.5rem;
+    font-size: 1.3rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    flex: 1;
+    animation: fadeIn 2.5s ease;
+}
+
+.NavigationBar h3 {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: wheat;
+    margin: 0 1.2rem 0 0;
+    font-size: 1.1rem;
+    animation: fadeIn 2.5s ease;
+}
+
+.NavigationBar .Items {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-left: auto;
+    animation: fadeIn 2s ease;
+}
+
+main {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 2rem 1.2rem 3rem 1.2rem;
+}
+
+.Intro1 .c1 {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.Heading {
+    font-size: 2rem;
+    font-weight: 900;
+    color: #04204d;
+    animation: fadeIn 2s linear, h1 6s linear;
+}
+
+.hero-img {
+    max-width: 200px;
+    width: 10vw;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.09);
+    animation: fadeIn 2s ease;
+}
+
+.score {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #003366;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 100;
+    font-style: italic;
+}
+
+section {
+    margin-bottom: 1.5rem;
+    animation: fadeIn 1s ease; /* Animation for each section */
+}
+
+section h2 {
+    margin-bottom: 0.6rem;
+    color: #003366;
+    font-size: 1.5rem;
+}
+
+ol, ul {
+    margin: 1rem 0;
+    padding-left: 1.5rem;
+    list-style-type: disc;
+}
+
+ol li, ul li {
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+p {
+    margin: 0.6rem 0;
+    text-align: justify;
+    text-justify: inter-word;
+    line-height: 1.6;
+    font-size: 1rem;
+    animation: blinkingText 5s ease-in-out infinite;
+}
+
+strong {
+    color: #000;
+    font-weight: bold;
+    transition: all 0.3s ease 200ms;
+    position: relative;
+}
+
+strong:hover {
+    color: #ff5733;
+    scale: 1.205;
+    text-shadow: 0 0 10px rgba(255, 87, 51, 0.7);
+    animation: highlightText 1s ease;
+}
+
+em {
+    color: #000;
+    font-style: italic;
+    transition: all 0.3s ease 200ms;
+    position: relative;
+}
+
+em:hover {
+    color: #3399ff;
+    scale: 1.205;
+    text-shadow: 0 0 10px rgba(51, 153, 255, 0.7);
+    animation: highlightText 1s ease;
+}
+
+em:active {
+    transform: scale(0.95);
+    color: #2266cc;
+    animation: pressEffect 0.3s ease-in-out;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(10px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInFooter {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes blinkingText {
+    0%, 100% { opacity: 60%; }
+    50% { opacity: 100%; }
+}
+
+@keyframes footerBlink {
+    0%, 100% { opacity: 0.8; }
+    50% { opacity: 1; }
+}
+
+@keyframes highlightText {
+    0% { background-color: transparent; }
+    50% { background-color: rgba(255, 255, 0, 0.3); }
+    100% { background-color: transparent; }
+}
+
+@keyframes pressEffect {
+    0% { transform: scale(1); }
+    50% { transform: scale(0.9); }
+    100% { transform: scale(1); }
+}
+
+/* Responsive Adjustments */
+@media (max-width: 700px) {
+    .NavigationBar {
+        flex-wrap: wrap;
+        padding: 0 0.7rem;
+        font-size: 0.92rem;
+    }
+    .Heading { font-size: 1.5rem; }
+    .hero-img { max-width: 100px; }
+    p { font-size: 0.9rem; }
+    ol li, ul li { font-size: 0.9rem; }
+}
+
+@media (max-width: 500px) {
+    .NavigationBar { flex-direction: column; align-items: flex-start; height: auto; }
+    .Heading { font-size: 1.2rem; }
+    .hero-img { display: none; }
+    p { font-size: 0.85rem; }
+    ol li, ul li { font-size: 0.85rem; }
+}
+
+@media (min-width: 1000px) {
+    .Heading { font-size: 3rem; }
+    p { font-size: 1.2rem; }
+    ol li, ul li { font-size: 1.2rem; }
+}
+
+/* Large Screens */
+@media (min-width: 4000px) {
+    body {
+        font-size: 2rem;
+    }
+
+    .NavigationBar {
+        font-size: 2rem;
+    }
+
+    .Heading {
+        font-size: 5rem;
+        animation: bounce 4s infinite;
+    }
+
+    .hero-img {
+        max-width: 600px;
+        box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+    }
+
+    section h2 {
+        font-size: 4rem;
+    }
+
+    p {
+        font-size: 2rem;
+    }
+
+    ol li, ul li {
+        font-size: 2rem;
+    }
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
